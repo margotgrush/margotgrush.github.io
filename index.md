@@ -41,7 +41,7 @@ M. Grushanina (2026). Under review.
   [arXiv preprint](http://arxiv.org/abs/2610.40491)
 
 - **Dynamic Mixture of Finite Mixtures of Factor Analysers**.
-M. Grushanina and S. Frühwirth-Schnatter (2026). Bayesian Analysis 21(4). 1829-1858.    
+M. Grushanina and S. Frühwirth-Schnatter (2026). Bayesian Analysis, 21(4), 1829-1858.    
 [published paper](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Dynamic-Mixture-of-Finite-Mixtures-of-Factor-Analysers/10.1214/25-BA1543.full) | [arXiv preprint](http://arxiv.org/abs/2307.07045)
 
 - **A Review of Bayesian Methods for Infinite Factorisations**.  
