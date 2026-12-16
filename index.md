@@ -20,6 +20,9 @@ My detailed CV can be found here: [CV](CV.pdf)
 - Variational inference
 - Time series models and forecasting
 
+# News
+I am currently looking for new academic opportunities in statistics, Bayesian methodology and machine learning. I would be happy to hear about relevant positions or potential collaborations.
+
 # Current projects
 
 **Multi-study factor regression biclustering**  
@@ -28,9 +31,6 @@ A Bayesian latent factor model for high-dimensional molecular data collected acr
 **Bayesian biclustering for multi-subject single-cell transcriptomic count data**  
 A Bayesian latent variable model for overdispersed single-cell RNA-seq count data with repeated measurements across individuals. The model introduces subject-specific activation of shared latent factors, allowing biological processes to be shared only across subsets of subjects while accounting for within-subject dependence and gene-specific overdispersion. Inference is carried out using variational Bayes with augmentation-based methods for tractable computation of all key model parameters.
 
-
-# News
-I am currently looking for new academic opportunities in statistics, Bayesian methodology and machine learning. I would be happy to hear about relevant positions or potential collaborations.
 
 # Publications
 ## Papers and Preprints
