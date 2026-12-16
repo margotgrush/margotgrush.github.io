@@ -30,6 +30,7 @@ A Bayesian latent variable model for overdispersed single-cell RNA-seq count dat
 
 
 # News
+I am currently looking for new academic opportunities in statistics, Bayesian methodology and machine learning. I would be happy to hear about relevant positions or potential collaborations.
 
 # Publications
 ## Papers and Preprints
