@@ -14,9 +14,9 @@ My detailed CV can be found here: [CV](CV.pdf)
 - Bayesian latent variable and factor models
 - Bayesian representation learning
 - Biclustering and structured sparsity
-- Mixture models and clustering methods
-- Bayesian nonparametrics 
-- Statistical methods for high-dimensional molecular data
+- Bayesian mixture models and model-based clustering
+- Bayesian nonparametrics
+- Statistical methods for high-dimensional genomic data
 - Variational inference
 - Time series models and forecasting
 
