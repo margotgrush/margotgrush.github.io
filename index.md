@@ -13,7 +13,6 @@ My detailed CV can be found here: [CV](CV.pdf)
 # Research Interests
 - Bayesian latent variable and factor models
 - Bayesian representation learning
-- Biclustering and structured sparsity
 - Bayesian mixture models and model-based clustering
 - Bayesian nonparametrics
 - Statistical methods for high-dimensional genomic data
