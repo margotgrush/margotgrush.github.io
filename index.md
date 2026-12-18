@@ -24,7 +24,7 @@ A Bayesian biclustering model for identifying groups of genes exhibiting coordin
 [Presentation slides (CFE-CMStatistics 2026, Berlin)](Presentation_CMStatistics_Grushanina.pdf)
 
 **Bayesian biclustering for multi-subject single-cell transcriptomic count data**  
-A Bayesian latent variable model for overdispersed single-cell RNA-seq count data with repeated measurements across individuals. The model introduces subject-specific activation of shared latent factors, allowing biological processes to be shared only across subsets of subjects while accounting for within-subject dependence and gene-specific overdispersion. Inference is carried out using variational Bayes with augmentation-based methods for tractable computation of all key model parameters.
+A Bayesian latent factor model for uncovering transcriptional programmes shared across subsets of individuals from single-cell RNA sequencing data. The model distinguishes between the presence of a transcriptional programme in an individual and the degree to which it is expressed in individual cells. Biclustering is performed jointly over genes and individuals, while accounting for within-subject dependence and gene-specific overdispersion. Computationally efficient inference is developed using variational Bayes and data augmentation techniques.
 [Presentation slides (MASAMB 2026, Cambridge)](Presentation_MASAMB26_Grushanina.pdf)
 
 
