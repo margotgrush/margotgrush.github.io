@@ -20,10 +20,12 @@ I am currently looking for new academic opportunities in statistics, Bayesian me
 # Current projects
 
 **Multi-study factor regression biclustering**  
-A Bayesian latent factor model for high-dimensional molecular data collected across multiple studies. The model combines multi-study factor analysis, factor regression and biclustering within a unified framework, allowing shared biological structure to be separated from study-specific variation while identifying subsets of molecular features that are active only in subsets of samples. The accompanying inference framework is based on scalable variational approximations, together with post-processing procedures for assessing identification of the recovered shared latent factors. A working draft of the manuscript is available at: [Multi-study factor regression biclustering](MSFRB.pdf)
+A Bayesian biclustering model for identifying groups of genes exhibiting coordinated expression patterns in subsets of individuals across multiple studies. We extend multi-study factor regression by imposing sparsity on both the loadings and scores of shared latent factors, allowing biclusters to overlap across genes and individuals while accounting for study-specific variation and covariate effects. We establish conditions for the identifiability of shared latent factors and develop scalable variational inference algorithms. The model is applied to colorectal cancer gene expression data.
+[Presentation slides (CFE-CMStatistics 2026, Berlin)](Presentation_CMStatistics_Grushanina.pdf)
 
 **Bayesian biclustering for multi-subject single-cell transcriptomic count data**  
 A Bayesian latent variable model for overdispersed single-cell RNA-seq count data with repeated measurements across individuals. The model introduces subject-specific activation of shared latent factors, allowing biological processes to be shared only across subsets of subjects while accounting for within-subject dependence and gene-specific overdispersion. Inference is carried out using variational Bayes with augmentation-based methods for tractable computation of all key model parameters.
+[Presentation slides (MASAMB 2026, Cambridge)](Presentation_MASAMB26_Grushanina.pdf)
 
 
 # Publications
