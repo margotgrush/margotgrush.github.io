@@ -11,13 +11,10 @@ Prior to academia, I worked for several years at the Research Department of [Ers
 My detailed CV can be found here: [CV](CV.pdf)
 
 # Research Interests
-- Bayesian latent variable and factor models
-- Bayesian representation learning
-- Bayesian mixture models and model-based clustering
-- Bayesian nonparametrics
-- Statistical methods for high-dimensional genomic data
-- Variational inference
-- Time series models and forecasting
+- Bayesian statistics and machine learning
+- Latent factor models and clustering
+- Scalable Bayesian inference
+- Statistical genomics and biostatistics
 
 # News
 I am currently looking for new academic opportunities in statistics, Bayesian methodology and machine learning. I would be happy to hear about relevant positions or potential collaborations.
