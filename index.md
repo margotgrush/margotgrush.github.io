@@ -112,7 +112,7 @@ The heading Selected Work Experience is already supported by your website layout
 
 # Beyond Research
 
-I love music and have studied classical piano and vocals for some years. I have also participated in several summer courses in jazz and creative music/songwriting at [Guildhall School of Music and Drama](https://www.gsmd.ac.uk) as well as had some amateur performances at various events.
+Music has always been an important part of my life. I studied classical piano and singing for several years and have more recently developed a particular interest in jazz and songwriting. I have also attended several summer courses in jazz and creative music at the [Guildhall School of Music and Drama](https://www.gsmd.ac.uk) and occasionally performed at various events.
 
 # Contact me
 
