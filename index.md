@@ -18,7 +18,7 @@ My detailed CV can be found here: [CV](CV.pdf)
 
 I am currently looking for new academic opportunities in statistics, Bayesian methodology and machine learning. I would be happy to hear about relevant positions or potential collaborations.
 
-- **December 2026** — Invited talk on *Multi-Study Factor Regression Biclustering* at CFE-CMStatistics 2026 in Berlin, Germany.
+- **December 2026** — Invited talk on [*Multi-Study Factor Regression Biclustering*](Presentation_CMStatistics_Grushanina.pdf) at CFE-CMStatistics 2026 in Berlin, Germany.
 
 - **December 2026** — My paper with Sylvia Frühwirth-Schnatter, [*Dynamic Mixture of Finite Mixtures of Factor Analysers*](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Dynamic-Mixture-of-Finite-Mixtures-of-Factor-Analysers/10.1214/25-BA1543.full), appeared in the December issue of *Bayesian Analysis*.
 
