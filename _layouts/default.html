@@ -68,10 +68,13 @@ article h1,article h1 span{color:#000}
 }
 section:target{scroll-margin-top:500px}
 body:not(:has(section:target)) nav a[href="#about"],body:has(#experience:target) nav a[href="#experience"],body:has(#research:target) nav a[href="#research"],body:has(#publications:target) nav a[href="#publications"],body:has(#teaching:target) nav a[href="#teaching"],body:has(#talks:target) nav a[href="#talks"]{color:#83344b;text-decoration:underline}
+.affiliation{display:block;margin-top:10px}
+aside b{display:block;text-wrap:balance}
+@media(max-width:710px){aside img{grid-row:1}aside div{grid-column:1/-1;margin-top:12px}}
 </style></head><body>
 {% assign blocks = content | split: '<h1' %}
 {% if blocks.size > 1 and content contains 'Current projects' %}
-<header id="about"><a class="logo" href="#">MG</a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#experience">Experience</a><a href="/CV.pdf">CV</a></nav></header><main><aside><img alt="Margarita Grushanina" src="https://user-images.githubusercontent.com/89254397/170114042-7f9c4514-8d97-4925-9c5f-c3762a4ea7ef.jpg"><p><b>Research Associate</b><br>Bayesian Statistics and Causal Inference<br>Imperial College London</p><div><a href="mailto:margarita.grushanina@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=oNq5UZIAAAAJ">Google Scholar</a><a href="https://github.com/margotgrush">GitHub</a><a href="https://www.linkedin.com/in/margotgrushanina/">LinkedIn</a></div></aside><div>
+<header id="about"><a class="logo" href="#">MG</a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#experience">Experience</a><a href="/CV.pdf">CV</a></nav></header><main><aside><img alt="Margarita Grushanina" src="https://user-images.githubusercontent.com/89254397/170114042-7f9c4514-8d97-4925-9c5f-c3762a4ea7ef.jpg"><p><b>Research Associate for Bayesian Statistics and Causal Inference</b><span class="affiliation">Department of Epidemiology and Biostatistics<br>School of Public Health<br>Imperial College London</span></p><div><a href="mailto:margarita.grushanina@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=oNq5UZIAAAAJ">Google Scholar</a><a href="https://github.com/margotgrush">GitHub</a><a href="https://www.linkedin.com/in/margotgrushanina/">LinkedIn</a></div></aside><div>
 {% comment %}Map the headings from index.md to the navigation tabs.{% endcomment %}
 {% for block in blocks offset:1 %}
   {% assign parts = block | split: '</h1>' %}
@@ -124,7 +127,7 @@ body:not(:has(section:target)) nav a[href="#about"],body:has(#experience:target)
 <h2>Beyond research</h2>{{ music }}
 {{ extra }}
 </article></div></main>
-<footer>Margarita Grushanina<a href="#about">Back to About</a></footer>
+
 {% else %}
 <div style="max-width:900px;margin:3em auto;padding:1em">{{ content }}</div>
 {% endif %}
