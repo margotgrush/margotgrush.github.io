@@ -4,7 +4,7 @@
 # About me
 I am a Research Associate for Bayesian Statistics and Causal Inference in the [Department of Epidemiology and Biostatistics, School of Public Health, Imperial College London](https://www.imperial.ac.uk/school-public-health). My research focuses on developing Bayesian statistical methods for learning latent structure in complex, high-dimensional biomedical data, with particular interests in latent factor models, mixture models, structured sparsity and scalable inference. 
 
-I obtained my PhD in Statistics and Econometrics from Vienna University of Economics and Business in 2023 under the supervision of Sylvia Frühwirth-Schnatter. Prior to joining Imperial, I worked as an economist and quantitative analyst at the Research Department of [Erste Group](https://www.erstegroup.com/en/home), where I was responsible for macroeconometric modelling and forecasting.
+I obtained my PhD in Statistics and Econometrics from Vienna University of Economics and Business in 2023 under the supervision of [Sylvia Frühwirth-Schnatter](https://statmath.wu.ac.at/~fruehwirth/). Prior to joining Imperial, I worked as an economist and quantitative analyst at the Research Department of [Erste Group](https://www.erstegroup.com/en/home), where I was responsible for macroeconometric modelling and forecasting.
 
 My detailed CV can be found here: [CV](CV.pdf)
 
