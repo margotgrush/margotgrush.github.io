@@ -9,10 +9,12 @@ I obtained my PhD in Statistics and Econometrics from Vienna University of Econo
 My detailed CV can be found here: [CV](CV.pdf)
 
 # Research Interests
-- Bayesian statistics and machine learning
-- Latent factor models and clustering
-- Scalable Bayesian inference
-- Statistical genomics and biostatistics
+- Bayesian nonparametrics and mixture models
+- Probabilistic machine learning
+- Sparse latent variable models
+- Model-based clustering and biclustering
+- High-dimensional inference
+- Scalable Bayesian computation
 
 # News
 
