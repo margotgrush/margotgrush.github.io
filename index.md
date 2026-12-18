@@ -108,15 +108,13 @@ M. Grushanina (2025). Bayesian Analysis, 20(1), pp. 316-318.
 - 2004–2005: Lecturer, Department of Economics, [Saint Petersburg State University](https://english.spbu.ru/) (Saint Petersburg, Russia)
 
 
-The heading Selected Work Experience is already supported by your website layout, so you can safely change it.
-
 # Beyond Research
 
 Music has always been an important part of my life. I studied classical piano and singing for several years and have more recently developed a particular interest in jazz and songwriting. I have also attended several summer courses in jazz and creative music at the [Guildhall School of Music and Drama](https://www.gsmd.ac.uk) and occasionally performed at various events.
 
 <div style="display:grid; grid-template-columns:minmax(0,1280fr) minmax(0,793fr); gap:12px; margin-top:20px">
-  <img src="/assets/Photo_piano.jpeg" alt="Margarita singing and playing the keyboard" loading="lazy">
-  <img src="/assets/Photo_mic.jpeg" alt="Margarita singing into a handheld microphone" loading="lazy">
+  <img src="/Photo_piano.jpeg" alt="Margarita singing and playing the keyboard">
+  <img src="/Photo_mic.jpeg" alt="Margarita singing into a handheld microphone">
 </div>
 
 # Contact me
