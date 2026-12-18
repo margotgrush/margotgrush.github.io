@@ -97,7 +97,7 @@ M. Grushanina (2025). Bayesian Analysis, 20(1), pp. 316-318.
 
 - **Insurance Mathematics**  
   Lecturer · 2004–2005  
-  *Undergraduate programme in Economics*
+  *BSc in Economics*
 
 # Selective Work Experience
 - 2024-present: Research Associate for Bayesian Statistics and Causal Inference, [School of Public Health, Imperial College London](https://www.imperial.ac.uk/school-public-health) (London, UK)
