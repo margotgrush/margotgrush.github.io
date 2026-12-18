@@ -2,7 +2,7 @@
 ![Me_Paris](https://user-images.githubusercontent.com/89254397/170114042-7f9c4514-8d97-4925-9c5f-c3762a4ea7ef.jpg)
 
 # About me
-I am a Research Associate for Bayesian Statistics and Causal Inference at the [Department of Epidemiology and Biostatistics, School of Public Health, Imperial College London](https://www.imperial.ac.uk/school-public-health). My research focuses on developing Bayesian statistical methods for learning latent structure in complex, high-dimensional data, with particular interests in latent factor models, mixture models, structured sparsity and scalable inference. 
+I am a Research Associate for Bayesian Statistics and Causal Inference at the [Department of Epidemiology and Biostatistics, School of Public Health, Imperial College London](https://www.imperial.ac.uk/school-public-health). My research focuses on developing Bayesian statistical methods for learning latent structure in complex, high-dimensional biomedical data, with particular interests in latent factor models, mixture models, structured sparsity and scalable inference. 
 
 I obtained my PhD in Statistics and Econometrics from Vienna University of Economics and Business in 2023 under the supervision of Sylvia Frühwirth-Schnatter. Prior to joining Imperial, I worked as an economist and quantitative analyst at the Research Department of [Erste Group](https://www.erstegroup.com/en/home), where I was responsible for macroeconometric modelling and forecasting.
 
