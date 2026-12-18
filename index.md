@@ -54,7 +54,7 @@ M. Grushanina (2025). Bayesian Analysis, 20(1), pp. 316-318.
 [discussion](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Sparse-Bayesian-Factor-Analysis-When-the-Number-of-Factors-Is/10.1214/24-BA1423.full)
 
 # Presentations & Posters
-- Invited talk at [CMStatistics 2026](https://www.cmstatistics.org/CFECMStatistics2026/) (Berlin, December 2026). Multi-study factor regression biclustering.
+- Invited talk at [CMStatistics 2026](https://www.cmstatistics.org/CFECMStatistics2026/) (Berlin, December 2026). Multi-study factor regression biclustering.[Slides](Presentation_CMStatistics_Grushanina.pdf)
 - Talk at [MASAMB 2026](https://www.mrc-bsu.cam.ac.uk/events/mathematical-and-statistical-aspects-molecular-biology-masamb-annual-meeting-2026) (Cambridge, September 2026). Multi-subject factor regression biclustering for scRNA-seq data. [Slides](Presentation_MASAMB26_Grushanina.pdf)
 - Poster at [CSML Workshop 2026](https://fsml-ucl.github.io/CSMLworkshop2026/) (London, April 2026). Multi-study factor regression biclustering. [Poster](MSFRB_Poster.pdf)
 - Talk at [Research Computing Showcase Day 2026, Imperial College London](https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/service-offering/research-engagement/rcs-events/research-computing-showcase-day-2026/) (London, April 2026). Multi-study factor regression biclustering. [Recording](https://www.youtube.com/watch?v=cAfzbZcxs7k)
