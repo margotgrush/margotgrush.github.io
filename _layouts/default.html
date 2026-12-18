@@ -26,7 +26,13 @@ li{margin:12px 0}
 li::marker{color:#83344b}
 .interests ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;padding:0;font-size:16px}
 .interests li{margin:0}
-.interests li:before{content:'– ';color:#83344b}
+.interests li:before{
+  content:'◆';
+  color:#83344b;
+  font-size:0.65em;
+  margin-right:10px;
+  vertical-align:middle;
+}
 .news{border-top:1px solid #ddd8d1;margin-top:32px}
 .news h2{margin-top:24px}
 .news ul,section>ul{list-style:none;padding:0}
