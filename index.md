@@ -101,9 +101,10 @@ M. Grushanina (2025). Bayesian Analysis, 20(1), pp. 316-318.
 
 # Selective Work Experience
 - 2024-present: Research Associate for Bayesian Statistics and Causal Inference, [School of Public Health, Imperial College London](https://www.imperial.ac.uk/school-public-health) (London, UK)
-- 2014-2024: Economist/quantitative analyst at [Research Department](https://www.erstegroup.com/en/research) of [Erste Group](https://www.erstegroup.com/en/home) (Vienna, Austria).
+- 2014-2024: Economist/quantitative analyst at [Research Department](https://www.erstegroup.com/en/research) of [Erste Group](https://www.erstegroup.com/en/home) (Vienna, Austria)
 - 2007-2013: Data analyst at Strategic Risk Management Department of [Erste Group](https://www.erstegroup.com/en/home) (Vienna, Austria).
-- 2006: Researcher at Strategic Research and Economics Branch, [UNIDO](https://www.unido.org/) (Vienna, Austria).
+- 2006: Researcher at Strategic Research and Economics Branch, [UNIDO](https://www.unido.org/) (Vienna, Austria)
+- 2004-2005: Lecturer Department of Economics, [Saint Petersburg State University](https://english.spbu.ru/) (Saint Petersburg, Russia)
 
 # Beyond Research
 
