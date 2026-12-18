@@ -15,7 +15,15 @@ My detailed CV can be found here: [CV](CV.pdf)
 - Statistical genomics and biostatistics
 
 # News
+
 I am currently looking for new academic opportunities in statistics, Bayesian methodology and machine learning. I would be happy to hear about relevant positions or potential collaborations.
+
+- **December 2026** — Invited talk on *Multi-Study Factor Regression Biclustering* at CFE-CMStatistics 2026 in Berlin, Germany.
+
+- **December 2026** — Our paper *Dynamic Mixture of Finite Mixtures of Factor Analysers*, joint work with Sylvia Frühwirth-Schnatter, appeared in the December issue of *Bayesian Analysis*.
+
+- **October 2026** — New preprint: *Weak Factor Recovery in Sparse Bayesian Factor Models under Exchangeable Shrinkage Process Prior*.
+
 
 # Current projects
 
