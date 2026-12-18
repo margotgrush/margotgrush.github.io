@@ -28,19 +28,23 @@ I am currently looking for new academic opportunities in statistics, Bayesian me
 # Current projects
 
 **Multi-study factor regression biclustering**\
-*Joint work with Leonardo Bottolo, Verena Zuber and Sylvia Frühwirth-Schnatter.*
+*Joint work with Leonardo Bottolo, Verena Zuber and Sylvia Frühwirth-Schnatter*
 
 A Bayesian biclustering model for identifying groups of genes exhibiting coordinated expression patterns in subsets of individuals across multiple studies. We extend multi-study factor regression by imposing sparsity on both the loadings and scores of shared latent factors, allowing biclusters to overlap across genes and individuals while accounting for study-specific variation and covariate effects. We establish conditions for the identifiability of shared latent factors and develop scalable variational inference algorithms. The model is applied to colorectal cancer gene expression data.
 
 [Presentation slides (CFE-CMStatistics 2026, Berlin)](Presentation_CMStatistics_Grushanina.pdf)
 
 **Bayesian biclustering for multi-subject single-cell transcriptomic count data**\
-*Joint work with Leonardo Bottolo and Verena Zuber.*
+*Joint work with Leonardo Bottolo and Verena Zuber*
 
 A Bayesian latent factor model for uncovering transcriptional programmes shared across subsets of individuals from single-cell RNA sequencing data. The model distinguishes between the presence of a transcriptional programme in an individual and the degree to which it is expressed in individual cells. Biclustering is performed jointly over genes and individuals, while accounting for within-subject dependence and gene-specific overdispersion. Computationally efficient inference is developed using variational Bayes and data augmentation techniques.
 
 [Presentation slides (MASAMB 2026, Cambridge)](Presentation_MASAMB26_Grushanina.pdf)
 
+**Variational Inference for Dynamic Mixtures of Finite Mixtures**\
+*Joint work with Thomas J. Bucco and Franz Hlawatsch*
+
+We develop scalable variational inference methods for Bayesian model-based clustering with dynamic mixtures of finite mixtures. This class of models provides considerable flexibility by placing priors on both the number of mixture components and the concentration parameter governing the sparsity of the mixture weights. We introduce a statistically equivalent reformulation of the model that enables tractable variational inference and derive both coordinate ascent and stochastic variational inference algorithms.
 
 # Publications
 ## Papers and Preprints
