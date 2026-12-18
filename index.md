@@ -39,8 +39,8 @@ M. Grushanina (2026). Under review.
   [arXiv preprint](http://arxiv.org/abs/2610.40491)
 
 - **Dynamic Mixture of Finite Mixtures of Factor Analysers**.
-M. Grushanina and S. Frühwirth-Schnatter (2026). Bayesian Analysis, 21(4), 1829-1858.    
-[published paper](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Dynamic-Mixture-of-Finite-Mixtures-of-Factor-Analysers/10.1214/25-BA1543.full) | [arXiv preprint](http://arxiv.org/abs/2307.07045)
+M. Grushanina and S. Frühwirth-Schnatter (2026). Bayesian Analysis, 21(4), 1829–1858.  
+[published paper](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Dynamic-Mixture-of-Finite-Mixtures-of-Factor-Analysers/10.1214/25-BA1543.full) | [arXiv preprint](https://arxiv.org/abs/2307.07045) | [R code](https://github.com/margotgrush/Dynamic_MFMFA)
 
 - **A Review of Bayesian Methods for Infinite Factorisations**.  
 M. Grushanina (2023).   
@@ -87,7 +87,7 @@ M. Grushanina (2025). Bayesian Analysis, 20(1), pp. 316-318.
 - 2014-2024: Economist/quantitative analyst at [Research Department](https://www.erstegroup.com/en/research) of [Erste Group](https://www.erstegroup.com/en/home) (Vienna, Austria).
 - 2007-2011: Data analyst at Strategic Risk Management Department of [Erste Group](https://www.erstegroup.com/en/home) (Vienna, Austria).
 
-# Miscellanea
+# Beyond Research
 
 I love music and have studied classical piano and vocals for some years. I have also participated in several summer courses in jazz and creative music/songwriting at [Guildhall School of Music and Drama](https://www.gsmd.ac.uk) as well as had some amateur performances at various events.
 
