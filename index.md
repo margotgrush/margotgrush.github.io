@@ -20,9 +20,9 @@ I am currently looking for new academic opportunities in statistics, Bayesian me
 
 - **December 2026** — Invited talk on *Multi-Study Factor Regression Biclustering* at CFE-CMStatistics 2026 in Berlin, Germany.
 
-- **December 2026** — My paper with Sylvia Frühwirth-Schnatter, [*Dynamic Mixture of Finite Mixtures of Factor Analysers*](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Dynamic-Mixture-of-Finite-Mixtures-of-Factor-Analysers/10.1214/25-BA1543.full), appeared in the December issue of *Bayesian* Analysis.
+- **December 2026** — My paper with Sylvia Frühwirth-Schnatter, [*Dynamic Mixture of Finite Mixtures of Factor Analysers*](https://projecteuclid.org/journals/bayesian-analysis/advance-publication/Dynamic-Mixture-of-Finite-Mixtures-of-Factor-Analysers/10.1214/25-BA1543.full), appeared in the December issue of *Bayesian Analysis*.
 
-- **October 2026** — New preprint: *Weak Factor Recovery in Sparse Bayesian Factor Models under Exchangeable Shrinkage Process Prior*.
+- **October 2026** — New preprint: [*Weak Factor Recovery in Sparse Bayesian Factor Models under Exchangeable Shrinkage Process Prior*](http://arxiv.org/abs/2610.40491).
 
 
 # Current projects
