@@ -84,8 +84,20 @@ M. Grushanina (2025). Bayesian Analysis, 20(1), pp. 316-318.
 
 # Teaching
 ## Imperial College London
-- Autumn 2026: *Introduction to Statistical Thinking and Data Analysis*. Teaching Assistant, MSc Epidemiology and MSc Health Data Analytics and Machine Learning.
-- Spring 2026: *Bayesian Reasoning and Methods for Spatio-Temporal Data*. Lecturer, MSc Epidemiology.
+
+- **Introduction to Statistical Thinking and Data Analysis**  
+  Teaching Assistant · Autumn 2026  
+  *MSc Epidemiology and MSc Health Data Analytics and Machine Learning*
+
+- **Bayesian Reasoning and Methods for Spatio-Temporal Data**  
+  Lecturer · Spring 2026  
+  *MSc Epidemiology*
+
+## Saint Petersburg State University
+
+- **Insurance Mathematics**  
+  Lecturer · 2004–2005  
+  *Undergraduate programme in Economics*
 
 # Selective Work Experience
 - 2024-present: Research Associate for Bayesian Statistics and Causal Inference, [School of Public Health, Imperial College London](https://www.imperial.ac.uk/school-public-health) (London, UK)
