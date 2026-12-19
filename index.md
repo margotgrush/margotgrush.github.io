@@ -124,9 +124,8 @@ M. Grushanina (2025). Bayesian Analysis, 20(1), pp. 316-318.
 
 Music has always been an important part of my life. I studied classical piano and singing for several years and have more recently developed a particular interest in jazz and songwriting. I have also attended several summer courses in jazz and creative music at the [Guildhall School of Music and Drama](https://www.gsmd.ac.uk) and occasionally performed at various events.
 
-<div style="display:grid; grid-template-columns:minmax(0,1280fr) minmax(0,793fr); gap:10px; max-width:460px; margin:18px auto 0">
+<div style="max-width:340px; margin:18px auto 0">
   <img src="/Photo_piano.jpeg" alt="Playing piano and singing">
-  <img src="/Photo_mic.jpeg" alt="Singing">
 </div>
 
 # Contact me
