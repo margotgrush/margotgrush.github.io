@@ -53,7 +53,7 @@ We develop scalable variational inference methods for Bayesian model-based clust
 
 - **Weak Factor Recovery in Sparse Bayesian Factor Models under Exchangeable Shrinkage Process Prior**.
 M. Grushanina (2026). Under review.  
-  [arXiv preprint](http://arxiv.org/abs/2610.40491)
+  [arXiv preprint](http://arxiv.org/abs/2610.40491) | [R code](https://github.com/margotgrush/WeakFactorRecovery)
 
 - **Dynamic Mixture of Finite Mixtures of Factor Analysers**.
 M. Grushanina and S. Frühwirth-Schnatter (2026). Bayesian Analysis, 21(4), 1829–1858.  
